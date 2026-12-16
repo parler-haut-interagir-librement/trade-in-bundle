@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=55953fc29e0e0acdab8fbb957b04ed620d8e970469406aa5d4ef2de49bb73c53 -->
+<!-- phil-dev source-sha256=3b75d496827ef5e267278eff53d2dd6336e62a53df0830ec62ae59ab99972dd9 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,19 @@
 Tous les changements notables de `phil/trade-in-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-16
+
+### Modifié
+
+- Exige `phil/money` 0.2, la version mineure publiée le 2026-12-15, et aucune plus ancienne.
+
+### Sécurité
+
+- Exige `phil/commerce-stored-value-bundle` 0.2.5-alpha, sa dernière version de sécurité ; les versions antérieures ne
+  sont plus acceptées.
+- Exige `phil/commerce-stored-value-bundle` 0.2.6-alpha, sa dernière version de sécurité ; les versions antérieures ne
+  sont plus acceptées.
 
 ## 0.1.0-alpha - 2026-12-11
 
