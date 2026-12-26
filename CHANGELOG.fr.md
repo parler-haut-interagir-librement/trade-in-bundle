@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=f6792651cb08e4b57eef51cd241d6553c2912c334403bda19cc0c5da8719ea69 -->
+<!-- phil-dev source-sha256=88546f5c0471cfaaec99766c2ea527de4473dd4991b5f5c49ee7b9a468924095 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/trade-in-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.3-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `phil/commerce-stored-value-bundle` 0.3.1-alpha, sa dernière version de sécurité ; les versions antérieures, qui
+  émettaient les cartes-cadeaux d'une commande dont l'argent n'était pas encaissé, ne sont plus acceptées.
 
 ## 0.1.2-alpha - 2026-12-22
 
