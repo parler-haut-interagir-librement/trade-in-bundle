@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=88546f5c0471cfaaec99766c2ea527de4473dd4991b5f5c49ee7b9a468924095 -->
+<!-- phil-dev source-sha256=b13984c348395e6f02daf7ede2328fd828e2e9d019e86d460f98fd3b46e98b8a -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,13 @@
 Tous les changements notables de `phil/trade-in-bundle` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.4-alpha - 2026-12-29
+
+### Sécurité
+
+- Demande `phil/commerce-stored-value-bundle` 0.4, et n'accepte plus les versions antérieures, où, sur MySQL et
+  MariaDB, `ann` dépensait le crédit en magasin de `Ann`. Exécutez sa migration sur MySQL et MariaDB.
 
 ## 0.1.3-alpha - 2026-12-26
 
